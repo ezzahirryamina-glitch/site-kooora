@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  font-family: Tahoma, Arial;
+  background: #f2f2f2;
+}
+.back {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(255,87,34,0.4);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff9800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* الكرة */
+.ball {
+  display: inline-block;
+  animation: spin 3s linear infinite,
+             bounce 1.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px orange);
+}
+
+/* دوران */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* نطّ */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Hover على اللوغو كامل */
+.logo:hover {
+  text-shadow: 0 0 10px orange,
+               0 0 20px #ff5722,
+               0 0 40px #ff9800;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Hover */
+.back:hover {
+  transform: translateX(-6px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(255,87,34,0.6);
+}
+
+/* Click */
+.back:active {
+  transform: scale(0.95);
+  box-shadow: 0 4px 10px rgba(255,87,34,0.4);
+}
+
+/* Icon effect */
+.back::before {
+  content: "⬅";
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.back:hover::before {
+  transform: translateX(-5px);
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav button {
+  padding: 10px 15px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.nav button.active {
+  background: orange;
+  color: white;
+}
+
+/* SECTIONS */
+.section {
+  display: none;
+  padding: 20px;
+}
+
+.section.active {
+  display: block;
+}
+
+/* TEAMS GRID */
+.teams {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.team {
+  background: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.team img {
+  width: 60px;
+  height: 60px;
+}
+
+/* MATCHES */
+.match {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* TEAM DETAILS */
+.back {
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.team {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.team p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+@media (max-width: 900px) {
+  .teams {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .teams {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+#team-details {
+  background: white;
+  border-radius: 15px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+#team-details h2 {
+  text-align: center;
+  color: orange;
+}
+
+#team-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+#team-details li {
+  background: #f5f5f5;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}

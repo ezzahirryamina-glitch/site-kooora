@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>KOORA MAROC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+ <h1 class="logo">
+  <span class="ball">⚽</span> KOORA
+</h1>
+
+  <div class="nav">
+    <button class="active" onclick="showSection('league', this)">🏆 البطولة</button>
+    <button onclick="showSection('matches', this)">📅 مباريات اليوم</button>
+  </div>
+</header>
+
+<!-- ===== البطولة ===== -->
+<section id="league" class="section active">
+
+  <div class="teams">
+<div class="team" onclick="showTeam('wydad_casablanca')">
+  <img src="pngwing.com.png">
+  <p>الوداد الرياضي</p>
+</div>
+
+<div class="team" onclick="showTeam('raja_casablanca')">
+  <img src="2026-02-054.png">
+  <p>الرجاء الرياضي</p>
+</div>
+
+<div class="team" onclick="showTeam('as_far_rabat')">
+  <img src="شعار_نادي_الجيش_الملكي.png">
+  <p>الجيش الملكي</p>
+</div>
+
+<div class="team" onclick="showTeam('mas_fes')">
+  <img src="MAS-Logo_official_by_brahim.png">
+  <p>المغرب الفاسي</p>
+</div>
+
+<div class="team" onclick="showTeam('difaa_el_jadidi')">
+  <img src="الدفاع.png">
+  <p>الدفاع الحسني الجديدي</p>
+</div>
+
+<div class="team" onclick="showTeam('fus_rabat')">
+  <img src="Fus-Rabat-new.png">
+  <p>فوس الرباط</p>
+</div>
+
+<div class="team" onclick="showTeam('hassania_agadir')">
+  <img src="2013.png">
+  <p>حسنية أكادير</p>
+</div>
+
+<div class="team" onclick="showTeam('ittihad_tanger')">
+  <img src="شعار_نادي_اتحاد_طنجة.png">
+  <p>إتحاد طنجة</p>
+</div>
+
+<div class="team" onclick="showTeam('cod_meknes')">
+  <img src="النادي_المكناسي_(شعار).png">
+  <p>النادي المكناسي </p>
+</div>
+
+<div class="team" onclick="showTeam('kawkab_marrakech')">
+  <img src="المراكش.png">
+  <p>الكوكب المراكشي</p>
+</div>
+
+<div class="team" onclick="showTeam('olympique_safi')">
+  <img src="Ocs.png">
+  <p>أولمبيك آسفي</p>
+</div>
+
+<div class="team" onclick="showTeam('uts_rabat')">
+  <img src="التواركة.png">
+  <p>إتحاد تواركة </p>
+</div>
+
+<div class="team" onclick="showTeam('uss_yacoub_el_mansour')">
+  <img src="Union_sportive_Yacoub_El_Mansour_Logo.png">
+  <p>إتحاد يعقوب المنصور</p>
+</div>
+
+<div class="team" onclick="showTeam('renaissance_zemamra')">
+  <img src="zemamra.png">
+  <p>نهضة الزمامرة</p>
+</div>
+
+<div class="team" onclick="showTeam('rs_berkane')">
+  <img src="2026-02-056.png">
+  <p>نهضة بركان</p>
+</div>
+
+<div class="team" onclick="showTeam('olympique_dcheira')">
+  <img src="Olympique_Dcheira_Logo.png">
+  <p>أولمبيك الدشيرة</p>
+</div>
+  </div>
+</section>
+
+<!-- ===== مباريات اليوم ===== -->
+<section id="matches" class="section">
+  <div class="match">الرجاء 🆚 الوداد <span>20:00</span></div>
+  <div class="match">الجيش 🆚 بركان <span>18:00</span></div>
+</section>
+
+<!-- ===== تفاصيل الفريق ===== -->
+<section id="team-details" class="section">
+    <img id="team-logo" style="width:80px;display:block;margin:auto;">
+
+  <button class="back" onclick="backToTeams()">⬅ رجوع</button>
+
+  <h2 id="team-name"></h2>
+  <p><strong>المدرب:</strong> <span id="coach"></span></p>
+
+  <h3>👥 اللاعبون</h3>
+  <ul id="players"></ul>
+
+  <h3>🏆 الألقاب</h3>
+  <ul id="titles"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
